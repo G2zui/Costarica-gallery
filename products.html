@@ -672,9 +672,19 @@
                     </div>
                 ` : '';
 
+                const productImage = (prod.images && prod.images.length) ? prod.images[0] : prod.image;
+                const productImageHtml = productImage
+                    ? `<img id="mainImage_${prod.id}" src="${productImage}" alt="${prod.nameAr}" onclick="openProductImage(this.src, '${prod.nameAr}')" class="w-full h-full object-cover cursor-zoom-in transform hover:scale-105 transition-transform duration-300">`
+                    : `<div class="flex h-full flex-col items-center justify-center gap-3 text-darkBrown/60" aria-label="Image coming soon"><i class="fa-regular fa-image text-5xl"></i><span class="text-sm font-bold"><span class="ar-text">الصورة ستضاف لاحقًا</span><span class="en-text hidden">Image coming soon</span></span></div>`;
+                const hasPrice = typeof prod.price === 'number' && Number.isFinite(prod.price);
+                const priceDisplay = hasPrice ? `${prod.price} EGP` : '<span class="text-sm">السعر يحدد لاحقًا</span>';
+                const addToCartButton = hasPrice
+                    ? `<button onclick="addToCart(${prod.id})" class="px-4 py-2.5 rounded-xl bg-darkBrown text-lightBeige font-bold hover:bg-accentBrown transition-all shadow-md text-sm flex items-center gap-2"><i class="fa-solid fa-cart-plus"></i><span class="ar-text">أضف للسلة</span></button>`
+                    : `<button type="button" disabled class="px-4 py-2.5 rounded-xl bg-darkBrown/40 text-lightBeige/80 font-bold cursor-not-allowed text-xs"><span class="ar-text">السعر يحدد لاحقًا</span><span class="en-text hidden">Price coming soon</span></button>`;
+
                 card.innerHTML = `
                     <div class="relative h-64 overflow-hidden bg-deepBeige">
-                        <img id="mainImage_${prod.id}" src="${prod.images ? prod.images[0] : prod.image}" alt="${prod.nameAr}" onclick="openProductImage(this.src, '${prod.nameAr}')" class="w-full h-full object-cover cursor-zoom-in transform hover:scale-105 transition-transform duration-300">
+                        ${productImageHtml}
                         <a href="product.html?id=${prod.id}" class="absolute left-3 top-3 bg-darkBrown text-lightBeige px-3 py-1.5 rounded-full text-xs font-bold shadow-md hover:bg-accentBrown" title="Open product page"><i class="fa-solid fa-up-right-from-square ml-1"></i> تفاصيل / Details</a>
                         ${prod.oldPrice ? '<span class="absolute top-3 right-3 bg-red-700 text-white text-xs font-bold px-2.5 py-1 rounded-full shadow">عرض خاص</span>' : ''}
                         ${(prod.images && prod.images.length > 1) ? `
@@ -704,14 +714,10 @@
                             ${customizationHtml}
                             <div class="flex items-baseline justify-between pt-2 border-t border-darkBrown/10">
                                 <div>
-                                    <span id="price_${prod.id}" class="text-xl font-extrabold text-darkBrown">${prod.price} EGP</span>
+                                    <span id="price_${prod.id}" class="text-xl font-extrabold text-darkBrown">${priceDisplay}</span>
                                     ${prod.oldPrice ? `<span class="text-xs text-darkBrown/60 line-through ml-2">${prod.oldPrice} EGP</span>` : ''}
                                 </div>
-                                <button onclick="addToCart(${prod.id})" class="px-4 py-2.5 rounded-xl bg-darkBrown text-lightBeige font-bold hover:bg-accentBrown transition-all shadow-md text-sm flex items-center gap-2">
-                                    <i class="fa-solid fa-cart-plus"></i>
-                                    <span class="ar-text">أضف للسلة</span>
-                                    
-                                </button>
+                                ${addToCartButton}
                             </div>
                         </div>
                     </div>
@@ -793,6 +799,10 @@
         // Add to Cart Logic
         function addToCart(prodId) {
             const product = products.find(p => p.id === prodId);
+            if (!product || typeof product.price !== 'number' || !Number.isFinite(product.price)) {
+                alert('سعر هذا المنتج لم يُحدد بعد.');
+                return;
+            }
             let selectedOptionText = '';
             let finalPrice = product.price;
             let customOptionText = '';

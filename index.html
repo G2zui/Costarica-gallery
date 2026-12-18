@@ -354,31 +354,31 @@
                     
                     <select id="chkGovernorate" onchange="updateDeliveryFee(this)" required class="w-full bg-deepBeige/50 border border-darkBrown/30 rounded-xl px-4 py-2.5 text-darkBrown focus:outline-none focus:ring-2 focus:ring-darkBrown">
                         <option value="" disabled selected>اختر المحافظة</option>
-                        <option value="الإسكندرية" data-price="90">الإسكندرية - 90 جنيه</option>
-                        <option value="القاهرة" data-price="100">القاهرة - 100 جنيه</option>
-                        <option value="الجيزة" data-price="110">الجيزة - 110 جنيه</option>
-                        <option value="القليوبية" data-price="110">القليوبية - 110 جنيه</option>
-                        <option value="الدقهلية" data-price="110">الدقهلية - 110 جنيه</option>
-                        <option value="البحيرة" data-price="110">البحيرة - 110 جنيه</option>
-                        <option value="الغربية" data-price="110">الغربية - 110 جنيه</option>
-                        <option value="الشرقية" data-price="110">الشرقية - 110 جنيه</option>
-                        <option value="المنوفية" data-price="110">المنوفية - 110 جنيه</option>
-                        <option value="كفر الشيخ" data-price="110">كفر الشيخ - 110 جنيه</option>
+                        <option value="الإسكندرية" data-price="55">الإسكندرية - 55 جنيه</option>
+                        <option value="القاهرة" data-price="85">القاهرة - 85 جنيه</option>
+                        <option value="الجيزة" data-price="105">الجيزة - 105 جنيه</option>
+                        <option value="القليوبية" data-price="95">القليوبية - 95 جنيه</option>
+                        <option value="الدقهلية" data-price="95">الدقهلية - 95 جنيه</option>
+                        <option value="البحيرة" data-price="95">البحيرة - 95 جنيه</option>
+                        <option value="الغربية" data-price="95">الغربية - 95 جنيه</option>
+                        <option value="الشرقية" data-price="95">الشرقية - 95 جنيه</option>
+                        <option value="المنوفية" data-price="95">المنوفية - 95 جنيه</option>
+                        <option value="كفر الشيخ" data-price="95">كفر الشيخ - 95 جنيه</option>
                         <option value="دمياط" data-price="110">دمياط - 110 جنيه</option>
-                        <option value="بورسعيد" data-price="110">بورسعيد - 110 جنيه</option>
-                        <option value="الإسماعيلية" data-price="110">الإسماعيلية - 110 جنيه</option>
-                        <option value="السويس" data-price="110">السويس - 110 جنيه</option>
-                        <option value="مطروح" data-price="110">مطروح - 110 جنيه</option>
-                        <option value="شمال سيناء" data-price="110">شمال سيناء - 110 جنيه</option>
-                        <option value="جنوب سيناء" data-price="110">جنوب سيناء - 110 جنيه</option>
-                        <option value="الفيوم" data-price="140">الفيوم - 140 جنيه</option>
-                        <option value="بني سويف" data-price="140">بني سويف - 140 جنيه</option>
-                        <option value="المنيا" data-price="140">المنيا - 140 جنيه</option>
-                        <option value="أسيوط" data-price="140">أسيوط - 140 جنيه</option>
-                        <option value="سوهاج" data-price="140">سوهاج - 140 جنيه</option>
-                        <option value="قنا" data-price="140">قنا - 140 جنيه</option>
-                        <option value="الأقصر" data-price="140">الأقصر - 140 جنيه</option>
-                        <option value="أسوان" data-price="140">أسوان - 140 جنيه</option>
+                        <option value="بورسعيد" data-price="95">بورسعيد - 95 جنيه</option>
+                        <option value="الإسماعيلية" data-price="95">الإسماعيلية - 95 جنيه</option>
+                        <option value="السويس" data-price="95">السويس - 95 جنيه</option>
+                        <option value="مطروح" data-price="115">مطروح - 115 جنيه</option>
+                        <option value="شمال سيناء" data-price="115">شمال سيناء - 115 جنيه</option>
+                        <option value="جنوب سيناء" data-price="115">جنوب سيناء - 115 جنيه</option>
+                        <option value="الفيوم" data-price="115">الفيوم - 115 جنيه</option>
+                        <option value="بني سويف" data-price="115">بني سويف - 115 جنيه</option>
+                        <option value="المنيا" data-price="115">المنيا - 115 جنيه</option>
+                        <option value="أسيوط" data-price="115">أسيوط - 115 جنيه</option>
+                        <option value="سوهاج" data-price="115">سوهاج - 115 جنيه</option>
+                        <option value="قنا" data-price="115">قنا - 115 جنيه</option>
+                        <option value="الأقصر" data-price="115">الأقصر - 115 جنيه</option>
+                        <option value="أسوان" data-price="115">أسوان - 115 جنيه</option>
                         <option value="الوادي الجديد" data-price="140">الوادي الجديد - 140 جنيه</option>
                         <option value="البحر الأحمر" data-price="140">البحر الأحمر - 140 جنيه</option>
                     </select>
@@ -848,9 +848,19 @@
                     </div>
                 ` : '';
 
+                const productImage = (prod.images && prod.images.length) ? prod.images[0] : prod.image;
+                const productImageHtml = productImage
+                    ? `<img id="mainImage_${prod.id}" src="${productImage}" alt="${prod.nameAr}" onclick="openProductImage(this.src, '${prod.nameAr}')" class="w-full h-full object-cover cursor-zoom-in transform hover:scale-105 transition-transform duration-300">`
+                    : `<div class="flex h-full flex-col items-center justify-center gap-3 text-darkBrown/60" aria-label="Image coming soon"><i class="fa-regular fa-image text-5xl"></i><span class="text-sm font-bold"><span class="ar-text">الصورة ستضاف لاحقًا</span><span class="en-text hidden">Image coming soon</span></span></div>`;
+                const hasPrice = typeof prod.price === 'number' && Number.isFinite(prod.price);
+                const priceDisplay = hasPrice ? `${prod.price} EGP` : '<span class="text-sm">السعر يحدد لاحقًا</span>';
+                const addToCartButton = hasPrice
+                    ? `<button onclick="addToCart(${prod.id})" class="px-4 py-2.5 rounded-xl bg-darkBrown text-lightBeige font-bold hover:bg-accentBrown transition-all shadow-md text-sm flex items-center gap-2"><i class="fa-solid fa-cart-plus"></i><span class="ar-text">أضف للسلة</span></button>`
+                    : `<button type="button" disabled class="px-4 py-2.5 rounded-xl bg-darkBrown/40 text-lightBeige/80 font-bold cursor-not-allowed text-xs"><span class="ar-text">السعر يحدد لاحقًا</span><span class="en-text hidden">Price coming soon</span></button>`;
+
                 card.innerHTML = `
                     <div class="relative h-64 overflow-hidden bg-deepBeige">
-                        <img id="mainImage_${prod.id}" src="${prod.images ? prod.images[0] : prod.image}" alt="${prod.nameAr}" onclick="openProductImage(this.src, '${prod.nameAr}')" class="w-full h-full object-cover cursor-zoom-in transform hover:scale-105 transition-transform duration-300">
+                        ${productImageHtml}
                         <a href="product.html?id=${prod.id}" class="absolute left-3 top-3 bg-darkBrown text-lightBeige px-3 py-1.5 rounded-full text-xs font-bold shadow-md hover:bg-accentBrown" title="Open product page"><i class="fa-solid fa-up-right-from-square ml-1"></i> / Details</a>
                         ${prod.oldPrice ? '<span class="absolute right-3 top-3 rounded-full bg-red-600 px-3 py-1 text-xs font-bold text-white shadow-md">خصم</span>' : ''}
                         ${(prod.images && prod.images.length > 1) ? `
@@ -881,14 +891,10 @@
                             ${customizationHtml}
                             <div class="flex items-baseline justify-between pt-2 border-t border-darkBrown/10">
                                 <div>
-                                    <span id="price_${prod.id}" class="text-xl font-extrabold text-darkBrown">${prod.price} EGP</span>
+                                    <span id="price_${prod.id}" class="text-xl font-extrabold text-darkBrown">${priceDisplay}</span>
                                     ${prod.oldPrice ? `<span class="text-xs text-darkBrown/60 line-through ml-2">${prod.oldPrice} EGP</span>` : ''}
                                 </div>
-                                <button onclick="addToCart(${prod.id})" class="px-4 py-2.5 rounded-xl bg-darkBrown text-lightBeige font-bold hover:bg-accentBrown transition-all shadow-md text-sm flex items-center gap-2">
-                                    <i class="fa-solid fa-cart-plus"></i>
-                                    <span class="ar-text">أضف للسلة</span>
-                                    
-                                </button>
+                                ${addToCartButton}
                             </div>
                         </div>
                     </div>
@@ -970,6 +976,10 @@
         // Add to Cart Logic
         function addToCart(prodId) {
             const product = products.find(p => p.id === prodId);
+            if (!product || typeof product.price !== 'number' || !Number.isFinite(product.price)) {
+                alert('سعر هذا المنتج لم يُحدد بعد.');
+                return;
+            }
             let selectedOptionText = '';
             let finalPrice = product.price;
             let customOptionText = '';

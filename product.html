@@ -30,7 +30,13 @@
     <a href="index.html#products" class="inline-flex items-center gap-2 mb-8 font-bold"><i class="fa-solid fa-arrow-right"></i> العودة للمنتجات / Back to products</a>
     <section class="grid md:grid-cols-2 gap-8 lg:gap-12 bg-lightBeige rounded-3xl p-5 md:p-8 shadow-xl border border-darkBrown/20">
         <div>
-            <div class="aspect-square bg-deepBeige rounded-2xl overflow-hidden shadow-md"><img id="mainImage" src="" alt="" class="w-full h-full object-cover"></div>
+            <div class="relative aspect-square bg-deepBeige rounded-2xl overflow-hidden shadow-md">
+                <img id="mainImage" alt="" class="hidden w-full h-full object-cover">
+                <div id="imagePlaceholder" class="absolute inset-0 flex flex-col items-center justify-center gap-3 text-darkBrown/60">
+                    <i class="fa-regular fa-image text-5xl"></i>
+                    <span class="font-bold">الصورة ستضاف لاحقًا / Image coming soon</span>
+                </div>
+            </div>
             <div id="thumbnails" class="grid grid-cols-6 gap-2 mt-3"></div>
         </div>
         <div class="flex flex-col justify-center gap-5">
@@ -82,8 +88,17 @@ async function initializeProduct() {
     const id = new URLSearchParams(location.search).get('id') || '1';
     const product = catalog[id] || Object.values(catalog)[0];
     document.title = product.name + ' | Costarica Gallery';
-    document.getElementById('mainImage').src = product.images[0] || '';
-    document.getElementById('mainImage').alt = product.name;
+    const mainImage = document.getElementById('mainImage');
+    const imagePlaceholder = document.getElementById('imagePlaceholder');
+    if (product.images.length) {
+        mainImage.src = product.images[0];
+        mainImage.alt = product.name;
+        mainImage.classList.remove('hidden');
+        imagePlaceholder.classList.add('hidden');
+    } else {
+        mainImage.removeAttribute('src');
+        imagePlaceholder.classList.remove('hidden');
+    }
     document.getElementById('productName').textContent = product.nameAr + ' | ' + product.name;
     document.getElementById('productDescription').textContent = product.description;
     document.getElementById('category').textContent = product.category;
@@ -104,10 +119,13 @@ async function initializeProduct() {
             priceElement.textContent = `${optionsSelect.selectedOptions[0].dataset.price} EGP`;
         });
     }
-    priceElement.textContent = `${productOptions[0]?.price || product.price} EGP`;
+    const displayedPrice = productOptions[0]?.price ?? product.price;
+    priceElement.textContent = typeof displayedPrice === 'number' && Number.isFinite(displayedPrice)
+        ? `${displayedPrice} EGP`
+        : 'السعر يحدد لاحقًا';
     document.getElementById('oldPrice').textContent = product.old || '';
     document.getElementById('thumbnails').innerHTML = product.images.map((src,index) => `<button onclick="selectPhoto('${src}',${index})" class="aspect-square rounded-lg overflow-hidden border-2 border-transparent thumbnail" data-index="${index}"><img src="${src}" alt="Product photo ${index+1}" class="w-full h-full object-cover"></button>`).join('');
-    selectPhoto(product.images[0] || '', 0);
+    if (product.images.length) selectPhoto(product.images[0], 0);
 }
 
 function selectPhoto(src,index) {
