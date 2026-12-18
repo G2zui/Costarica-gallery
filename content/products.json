@@ -8,7 +8,7 @@
       "descAr": "قلادة أنيقة مصممة خصيصاً لك، متوفرة بلونين فاخرين (الذهبي والفضي) مع لمسة براقة.",
       "descEn": "Elegant custom necklace available in gold & silver finishes with sparkling details.",
       "price": 245,
-      "oldPrice": 300,
+      "oldPrice": 450,
       "image": "Necklace/nec1.JPG",
       "images": [
         "Necklace/nec1.JPG",
@@ -91,7 +91,7 @@
       "nameEn": "Genuine leather wallet, with custom engraving available for any phrase upon request.",
       "descAr": " محفظة جلدية أصلية، مع إمكانية النقش المخصص لأي عبارة عند الطلب.",
       "descEn": "A personalized wall clock for birthdays, memories, and special occasions.",
-      "price": 395,
+      "price": 350,
       "oldPrice": null,
       "images": [
         "Frames/w1.JPG",
@@ -107,7 +107,7 @@
       "nameEn": "Stainless steel bracelet with a personalized photo engraving.",
       "descAr": "سوار من الفولاذ المقاوم للصدأ مع نقش صورة مخصصة.",
       "descEn": "A stainless steel bracelet with a personalized photo engraving.",
-      "price": 260,
+      "price": 385,
       "images": [
         "Frames/sb1.JPG",
         "Frames/sb2.JPG",
@@ -137,8 +137,8 @@
       "nameEn": "Stainless steel Arabic calligraphy bracelet.",
       "descAr": "سوار من الفولاذ المقاوم للصدأ مع نقش الخط العربي، متوفر بالذهبي والفضي.",
       "descEn": "A stainless steel bracelet with Arabic and English calligraphy.",
-      "price": 340,
-      "oldPrice": 390,
+      "price": 295,
+      "oldPrice": null,
       "images": [
         "Frames/bb1.JPG",
         "Frames/bb2.JPG",
@@ -218,26 +218,19 @@
     },
     {
       "id": 4,
-      "category": "boxgift",
-      "nameAr": "صندوق هدايا فاخر متكامل",
-      "nameEn": "Luxury Gift Box Set",
-      "descAr": "صندوق هدايا مصمم بعناية ليحتوي على أثمن اللحظات والقطع المتاحة.",
-      "descEn": "Carefully crafted gift box designed to hold your most precious items and memories.",
-      "price": 450,
-      "oldPrice": 520,
-      "image": "https://placehold.co/600x600/C4B295/362922?text=Gift+Box",
-      "options": [
-        {
-          "labelAr": "صندوق كلاسيكي بني",
-          "labelEn": "Classic Brown Box",
-          "value": "brown"
-        },
-        {
-          "labelAr": "صندوق بيج فاخر",
-          "labelEn": "Luxury Beige Box",
-          "value": "beige"
-        }
+      "category": "bundle",
+      "nameAr": "  صندوق هدايا هاري بوتر",
+      "nameEn": "Harry Potter set",
+      "descAr": "طقم هدايا هاري بوتر الساحر، مثالي للمعجبين الذين يعشقون لمسة من سحر عالم السحرة .",
+      "descEn": "  A magical Harry Potter gift set, perfect for fans who love a little wizarding world magic.                            .",
+      "price": 990,
+      "oldPrice": null,
+      "images": [
+        "box/hr1.jpeg",
+        "box/hr3.jpeg"
+        
       ]
+  
     },
     {
       "id": 5,
@@ -464,6 +457,241 @@
         "mugs/34.jpeg"
        
       ]
+    },
+    {
+"id": 21,
+      "category": "mugs",
+      "nameAr": "مج عيد الميلاد رجل الثلج",
+      "nameEn": "Snowman Christmas Mug",
+      "descAr": " مج كريسماس دافئ بتصميم رجل ثلج لطيف، مثالي للمشروبات الشتوية .",
+      "descEn": "A cozy Christmas mug featuring a cute snowman design, perfect for winter drinks.",
+      "price": 425,
+      "oldPrice":null,
+      "images": [
+        "mugs/cr1.jpeg",
+        "mugs/cr2.jpeg"
+      
+      ]
+  },
+  {
+"id": 22,
+      "category": "mugs",
+      "nameAr": "مج بطيء أصفر",
+      "nameEn": "Yellow Duck Mug",
+      "descAr": "مج بطّة صفراء مبهج، مثالي لإضافة لمسة من المرح إلى روتينك الصباحي.",
+      "descEn": "A cheerful yellow duck mug, perfect for adding a touch of fun to your morning routine.",
+      "price": 425,
+      "oldPrice":null,
+      "images": [
+        "mugs/du1.jpeg"
+        
+      ]
+  },
+  {
+"id": 23,
+      "category": "mugs",
+      "nameAr": "مج ستيتش وأنجل  للكابل",
+      "nameEn": "Stitch & Angel Couple Mugs",
+      "descAr": " مج مطابق لستيتش وأنجل, مثالي لمشاركة اللحظات الحلوة.",
+      "descEn": "A lovely matching mug set featuring Stitch and Angel, perfect for sharing sweet moments.",
+      "price": 495,
+      "oldPrice":null,
+      "images": [
+        "mugs/stit1.jpeg"
+        
+      ]
+  },
+    {
+"id": 24,
+      "category": "mugs",
+      "nameAr": " طقم مجّات ديزني للثنائيات – رابونزل وفلين رايدر ",
+      "nameEn": "Disney Couple Mugs – Rapunzel & Flynn",
+      "descAr": " وأخيراً رأيت النور... ✨🏮 ابدأوا كل صباح سوا مع طقم مجّات ديزني الساحر لـ رابونزل وفلين. الهدية المثالية لشريك حياتك أو أقرب شخص لقلبك!.",
+      "descEn": "And at last I see the light... ✨🏮 Start every morning together with our dreamy Disney Rapunzel & Flynn couple mugs. The ultimate gift for your favorite person!.",
+      "price": 450,
+      "oldPrice":null,
+      "images": [
+        "mugs/dp1.jpeg"
+        
+      ]
+  },
+   {
+"id": 25,
+      "category": "mugs",
+      "nameAr": " طقم مجّات ديزني للثنائيات – سيندريلا و الأمير تشارمينغ ",
+      "nameEn": "Disney Couple Mugs – Cinderella & Prince Charming",
+      "descAr": " وأخيراً رأيت النور... ✨🏮 ابدأوا كل صباح سوا مع طقم مجّات ديزني الساحر لـ سيندريلا و الأمير تشارمينغ. الهدية المثالية لشريك حياتك أو أقرب شخص لقلبك!.",
+      "descEn": "And at last I see the light... ✨🏮 Start every morning together with our dreamy Disney Cinderella & Prince Charming couple mugs. The ultimate gift for your favorite person!.",
+      "price": 450,
+      "oldPrice":null,
+      "images": [
+        "mugs/dp2.jpeg"
+        
+      ]
+  },
+     {
+"id": 26,
+      "category": "mugs",
+      "nameAr": " طقم مجّات الشوكولاتة ",
+      "nameEn": "Chocolate Fondue Mugs",
+      "descAr": " وأخيراً رأيت النور... ✨🏮 ابدأوا كل صباح سوا مع طقم مجّات الشوكولاتة الساحر. الهدية المثالية لشريك حياتك أو أقرب شخص لقلبك!.",
+      "descEn": "And at last I see the light... ✨🏮 Start every morning together with our dreamy chocolate fondue mugs. The ultimate gift for your favorite person!.",
+      "price": 225,
+      "oldPrice":null,
+      "images": [
+        "mugs/cho1.jpeg"
+        
+      ]
+  },
+    {
+"id": 27,
+      "category": "mugs",
+      "nameAr": " مج ستيتش ",
+      "nameEn": "Stitch Mug",
+      "descAr": "مج ستيتش لطيف مع علبة هدايا مطابقة، مثالي للحظات القهوة اليومية .",
+      "descEn": "A cute Stitch mug with a matching gift box, perfect for everyday coffee moments.",
+      "price": 495,
+      "oldPrice":null,
+      "images": [
+        "mugs/sii1.jpeg"
+        
+      ]
+  },
+    {
+"id": 28,
+      "category": "mugs",
+      "nameAr": " مج بقالب بقرة لطيف",
+      "nameEn": "Cute cow-themed mug",
+      "descAr": "مج بقالب بقرة لطيف مع علبة هدايا مطابقة، مثالي للحظات القهوة اليومية .",
+      "descEn": "Cute cow-themed mug with an adorable design, perfect for adding a fun touch to your coffee routine.",
+      "price": 475,
+      "oldPrice":null,
+      "images": [
+        "mugs/cow1.jpeg"
+        
+      ]
+  },
+      {
+"id": 29,
+      "category": "mugs",
+      "nameAr": " مج زهري مزهر ",
+      "nameEn": "Cute pink floral mug",
+      "descAr": "مج زهري مزهر مع علبة هدايا مطابقة، مثالي للحظات القهوة اليومية .",
+      "descEn": "Cute pink floral mug with an adorable design, perfect for adding a fun touch to your coffee routine.",
+      "price": 280,
+      "oldPrice":null,
+      "images": [
+        "mugs/ah1.jpeg"
+        
+      ]
+  },
+        {
+"id": 30,
+      "category": "mugs",
+      "nameAr": " مج ستيتش وأنجل -أبلاش",
+      "nameEn": "Stitch & Angel -Up Plush Mug",
+      "descAr": "دمى قطنية ناعمة ولطيفة لـ 'ستيتش' و'أنجل' ببطون مضيئة، مثالية للحظات الدفء والاحتضان.",
+      "descEn": "Soft and adorable Stitch and Angel plush toys with glowing bellies, perfect for cuddly moments.",
+      "price": 450,
+      "oldPrice":null,
+      "images": [
+        "mugs/stit66.jpeg"
+        
+      ]
+  },
+  
+    {
+      "id": 21,
+      "category": "boxgift",
+      "nameAr": " صندوق هدايا تيتش أزرق 1",
+      "nameEn": " blue stitched gift box 1",
+      "descAr": " بتدور على الهدية المميزة اللي تنطق لطافة؟ 🎁💙 افتح سحر الجمال مع صندوق هدايا 'ستيتش' الأزرق الحصري. هدية مضمونة ترسم أكبر ابتسامة على وش اللي تحبهم .",
+      "descEn": "Looking for the ultimate gift that screams adorable? 🎁💙 Unbox the magic with our exclusive Blue Stitch gift box. Guaranteed to put the biggest smile on their face.",
+      "price": 1999,
+      "oldPrice": null,
+      "images": [
+        "box/bl1.jpeg"
+      ]
+    },
+    {
+      "id": 22,
+      "category": "boxgift",
+      "nameAr": " صندوق هدايا تيتش أزرق 2",
+      "nameEn": " blue stitched gift box 2",
+      "descAr": " بتدور على الهدية المميزة اللي تنطق لطافة؟ 🎁💙 افتح سحر الجمال مع صندوق هدايا 'ستيتش' الأزرق الحصري. هدية مضمونة ترسم أكبر ابتسامة على وش اللي تحبهم .",
+      "descEn": "Looking for the ultimate gift that screams adorable? 🎁💙 Unbox the magic with our exclusive Blue Stitch gift box. Guaranteed to put the biggest smile on their face.",
+      "price": 1660,
+      "oldPrice": null,
+      "images": [
+        "box/bl2.jpeg"
+      ]
+    },
+    {
+      "id": 23,
+      "category": "boxgift",
+      "nameAr": "بوكس هدايا  هاري بوتر",
+      "nameEn": "Harry Poter Gift Box ",
+      "descAr": " رسالة هوجورتس وصلتك أخيراً! ⚡🦉 افتح عالم مليان سحر مع صندوق هدايا هاري بوتر الحصري. كل اللي يحتاجه أي عاشق حقيقي لعالم السحرة في بوكس واحد ساحر.",
+      "descEn": " Your Hogwarts letter has finally arrived! ⚡🦉 Unbox a world of pure magic with our exclusive Harry Potter gift box. Everything a true Potterhead needs in one enchanting package! .",
+      "price": 1260,
+      "oldPrice": null,
+      "images": [
+        "box/hr2.jpeg"
+        
+      ]
+    },
+    {
+      "id": 24,
+      "category": "boxgift",
+      "nameAr": "  بوكس هدايا بينك ستيتش ",
+      "nameEn": "Bink Stitch Gift Box ",
+      "descAr": "  جميل باللون الوردي مع لمسة من سحر أوهانا! 💖🌺 صندوق هدايا بينك ستيتش مليان حلاوة ومفاجآت لطيفة. الهدية الأحلى لكل عاشق لشخصيات ستيتش وأنجل .",
+      "descEn": "Pretty in pink with a touch of Ohana magic! 💖🌺 Our Pink Stitch gift box is overflowing with sweetness and adorable surprises. The dreamiest gift for every Stitch & Angel lover .",
+      "price": 1945,
+      "oldPrice": null,
+      "images": [
+        "box/bt.jpeg"
+      ]
+    },
+    {
+      "id": 25,
+      "category": "boxgift",
+      "nameAr": " مرآه فينتدج ",
+      "nameEn": "Vintag Mirror ",
+      "descAr": "  ناقة خالدة تنعكس في كل تفصيلة. ✨🪞 ضيف لمسة من السحر الكلاسيكي الراقي لمكانك مع المراية الفينتاج التحفة دي. لأن كل ركن في بيتك يستاهل لمسة جمال ملكية .",
+      "descEn": "Timeless elegance reflected in every detail. ✨🪞 Add a touch of classic vintage charm to your space with this stunning mirror. Because every corner deserves a little royal magic.",
+      "price": 235,
+      "oldPrice": null,
+      "images": [
+        "box/vm1.jpeg"
+      ]
+    },
+    {
+      "id": 26,
+      "category": "boxgift",
+      "nameAr": " مرآه طاولة وردي أنيق",
+      "nameEn": "Elegant pink table mirror",
+      "descAr": "  أنيقة باللون الوردي مع لمسة من الذهب الوردي! 🌸🪞 ضيف لمسة من الرقي على طاولة الزينة بتاعتك مع المراية الأنيقة دي. لأن الاستعداد لازم دايمًا يكون بالشكل ده من الجمال.",
+      "descEn": " Pretty in pink with a touch of rose gold! 🌸🪞 Elevate your vanity setup with this elegant table mirror. Because getting ready should always feel this glamorous.",
+      "price": 245,
+      "oldPrice": null,
+      "images": [
+        "box/vm2.jpeg"
+      ]
+    },
+     {
+      "id": 27,
+      "category": "boxgift",
+      "nameAr": "قلادة اللؤلؤ",
+      "nameEn": "The Pearl Necklace",
+      "descAr": "  أنيقة باللون الوردي مع لمسة من الذهب الوردي! 🌸🪞 ضيف لمسة من الرقي على طاولة الزينة بتاعتك مع المراية الأنيقة دي. لأن الاستعداد لازم دايمًا يكون بالشكل ده من الجمال.",
+      "descEn": " An elegant pearl necklace with a beautiful heart-shaped pendant, presented in a lovely gift box. A timeless piece that symbolizes endless love.",
+      "price": 250,
+      "oldPrice": null,
+      "images": [
+        "box/nec6.jpeg"
+      ]
     }
+  
   ]
 }
